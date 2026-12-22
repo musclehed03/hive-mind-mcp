@@ -1,4 +1,4 @@
-# Hive-Mind — submission package checklist
+# Hive-Mind™ — submission package checklist
 
 Deadline: Nov 4, 2026, 9:00 PM ET (8:00 PM CT). Track: Indie Developer.
 Theme: Build for Your World.

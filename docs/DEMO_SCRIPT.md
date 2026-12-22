@@ -1,4 +1,4 @@
-# Hive-Mind — 3-minute demo script
+# Hive-Mind™ — 3-minute demo script
 
 Total: 3:00 (beats sum to 2:50, plus 10 seconds of breathing room —
 rehearse to finish the closing line by 2:50; do not run past 3:10).

@@ -2,7 +2,7 @@
 
 [github.com/musclehed03](https://github.com/musclehed03) · [dollhousedeviants.com](https://dollhousedeviants.com)
 
-# Hive-Mind MCP — "Never Restate Yourself"
+# Hive-Mind™ MCP — "Never Restate Yourself"
 
 Persistent-memory MCP server built for the Meta Global AI Developer Hackathon
 2026 (Indie Developer track, theme: Build for Your World). One memory layer

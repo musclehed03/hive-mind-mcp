@@ -1,4 +1,4 @@
-# Integrations — connect Hive-Mind in minutes (Blocks 12, 15–16)
+# Integrations — connect Hive-Mind™ in minutes (Blocks 12, 15–16)
 
 Hive-Mind is one MCP server with two transports and one
 OpenAI-compatible model client. There is nothing to install

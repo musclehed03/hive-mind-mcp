@@ -1,6 +1,6 @@
-# Hive-Mind — submission form answers
+# Hive-Mind™ — submission form answers
 
-Team: Dollhouse Deviants. Track: Indie Developer. Theme: Build for Your World.
+Team: Dollhouse Deviants™. Track: Indie Developer. Theme: Build for Your World.
 Copy each block into its field. Items marked YOUR PICK need one tap from you — my suggestion is noted, the choice is yours.
 
 ## Which track are you submitting to?
