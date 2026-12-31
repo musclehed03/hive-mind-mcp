@@ -2,6 +2,8 @@
 
 [github.com/musclehed03](https://github.com/musclehed03) · [dollhousedeviants.com](https://dollhousedeviants.com)
 
+**Where things stand:** Built and working — the whole test run passes, and there's a short demo video linked further down this page. There's no download package yet; for now it lives here as code.
+
 # Hive-Mind™ MCP — "Never Restate Yourself"
 
 Persistent-memory MCP server built for the Meta Global AI Developer Hackathon
